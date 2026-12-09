@@ -19,7 +19,7 @@ Note that the condition is not inside parentheses, and that a colon follows the 
 
 # Indentation
 
-Python uses <strong>indentation</strong> (spaces or tabs at the beginning of lines) to define which code belongs inside the `if`{.python}/`elif`{.python}/`else`{.python} block. The code that should execute conditionally may span multiple lines and must be  indented the same amount. The first unindented line after the conditional block ends the block and will be executed when the block finishes executing.
+Python uses **indentation** (spaces or tabs at the beginning of lines) to define which code belongs inside the `if`{.python}/`elif`{.python}/`else`{.python} block. The code that should execute conditionally may span multiple lines and must be  indented the same amount. The first unindented line after the conditional block ends the block and will be executed when the block finishes executing.
 
 ```py-cell
 x = 5
